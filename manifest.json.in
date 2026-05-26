@@ -1,0 +1,15 @@
+{
+    "name": "cgpa.balaji",
+    "description": "calculate cgpa for 9 subjects",
+    "architecture": "$ENV{ARCH}",
+    "title": "cgpacalculator",
+    "hooks": {
+        "cgpa": {
+            "apparmor": "cgpa.apparmor",
+            "desktop":  "cgpa.desktop"
+        }
+    },
+    "version": "1.0.0",
+    "maintainer": "balaji <email@gmail.com>",
+    "framework" : "$ENV{CLICK_FRAMEWORK}"
+}
